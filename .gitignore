@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Envs & secrets
+.env
+src/.env
+
+# Data (large / kaggle / processed)
+data/raw/
+data/processed/
+
+# Charts & reports (generated)
+charts/
+reports/
+
+# Archive folder (optional: contains heavy CSVs)
+archive/
+
+# VSCode & system files
+.vscode/
+*.log
+.DS_Store
